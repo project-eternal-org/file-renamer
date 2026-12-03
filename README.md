@@ -1,20 +1,24 @@
-# File Renamer & Organizer
+# File Renamer & Organizer — free
 
-Batch-rename files safely — dry-run first, never overwrite. Install-free Python 3.9+.
+Batch-rename safely: dry-run preview by default, `--apply` to rename, never overwrites (conflicts get `_2`, `_3`), optional sort by extension/month.
+
+Install-free Python 3.9+ (standard library only). Everything runs locally; your files never leave your machine.
 
 ```bash
-python3 renamer.py --pattern "{date}_{seq}_{name}" --dir ./photos          # preview only
-python3 renamer.py --pattern "{date}_{seq}_{name}" --dir ./photos --apply  # rename
+python3 renamer.py --pattern "{date}_{seq}_{name}" --dir ./photos
 ```
 
-Tokens: `{name}` original stem, `{ext}`, `{seq}` padded number, `{date}` file date, `{parent}` folder name. Conflicts get `_2`, `_3` and are reported — nothing is silently overwritten. Optionally sort into subfolders by extension or month.
+Run the included self-tests: `python3 test_*.py`
 
-## Get the full tool
+## Don't want to run it yourself?
 
-19 USDT (TRC20), delivered by email after on-chain verification:
-https://telegra.ph/File-Renamer--Organizer--batch-rename-safely-dry-run-first-12-03
+**Done-for-you data cleaning service:** email your messy CSV/Excel export to scapking@muse.ai — get the cleaned file + summary report back within 24 hours. 5 USDT per file (3 USDT/file for 5+ files), USDT-TRC20. Files are processed locally and deleted after delivery. Custom scripts from 29 USDT.
 
-Support: scapking@muse.ai
+Details: https://project-eternal-org.github.io/
+
+## More from PROJECT ETERNAL
+
+- Freelancer Business Templates Pack, AI Prompts for Office & Data Work (102 prompts), Python Automation for Office Workers mini-guide — see the home page.
 
 ---
-PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking.
+PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking. MIT licensed.
